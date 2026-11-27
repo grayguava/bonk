@@ -103,9 +103,8 @@ app checks before it downloads and, if the answer is no, sends the user to the s
 where that is decided. The install itself is the system's: it shows its own screen, and the
 user taps install. Nothing can be installed without that tap.
 
-The permission this needs is `REQUEST_INSTALL_PACKAGES`, and Google Play only grants it to a
-few kinds of app. If Bonk ever goes on Play, the updater has to be reconsidered: Play's own
-in-app update would be the way, and it only sees versions published through Play.
+The permission this needs is `REQUEST_INSTALL_PACKAGES`, and Android grants it per app, from
+its own settings.
 
 An update keeps the app's data, so the streaks and the name survive it. The process is
 killed by a successful install, so the app is opened again by hand afterwards.
